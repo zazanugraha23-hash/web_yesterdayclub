@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YESTERDAY CLUB</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Cream+Soda&family=DM+Sans:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        lilita: ['Lilita One', 'sans-serif'],
+                        cherry: ['Cherry Cream Soda', 'sans-serif'],
+                        dm: ['DM Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#F2E6D2] text-[#302B25] font-dm">
+
+   <!-- TOP RUNNING TEXT -->
+<div class="bg-[#57951B] text-black py-2 overflow-hidden">
+  <div class="flex justify-around font-dm font-bold text-xs italic">
+    <span>★ DRESS LIKE NO OTHER ★</span>
+    <span>★ OLD BUT GOLD ★</span>
+    <span>★ WELCOME TO YESTERDAY CLUB ★</span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="bg-[#FFE34D] border-b-2 border-black
+            grid grid-cols-3 items-center px-6 py-4">
+
+  <!-- LEFT MENU -->
+  <div class="flex gap-5 font-dm text-sm font-bold">
+    <a href="index.html">HOME</a>
+    <a href="shop.html">SHOP</a>
+  </div>
+
+  <!-- LOGO -->
+  <a href="index.html"
+     class="font-lilita text-2xl text-center">
+    YESTERDAY CLUB
+  </a>
+
+  <!-- RIGHT MENU -->
+  <div class="flex justify-end gap-5 font-dm text-sm font-bold">
+    <a href="detail.html">DETAIL</a>
+    <a href="cart.html">BAG (0)</a>
+  </div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="bg-[#C83216] border-b-2 border-black
+                grid grid-cols-1 md:grid-cols-2">
+
+  <!-- HERO IMAGE -->
+  <div class="p-5 md:p-8">
+    <img
+      src="assets\1960s Tops, Shirts, and Blouse Styles _ History.jpg"
+      alt="1960s vintage fashion collection"
+      class="w-full aspect-[2/3] object-cover
+             border-2 border-black"
+    >
+  </div>
+
+  <!-- HERO TEXT -->
+  <div class="flex flex-col justify-center
+              items-center text-center
+              px-6 py-12 md:px-10">
+
+    <p class="font-cherry text-lg text-[#FFE34D]">
+      WELCOME TO YESTERDAY CLUB
+    </p>
+
+    <h1 class="font-lilita text-5xl md:text-7xl
+               text-[#FFE34D] leading-tight mt-5">
+      FASHION NEVER
+      GOES OUT OF STYLE.
+    </h1>
+
+    <p class="font-dm text-white text-sm
+              leading-7 mt-6 max-w-sm">
+      Discover timeless pieces, vintage finds,
+      and styles that never get old.
+    </p>
+
+    <a href="shop.html"
+       class="mt-8 bg-[#FFE34D] text-black
+              border-2 border-black rounded-full
+              px-8 py-3 font-dm font-bold
+              hover:bg-white">
+      DISCOVER COLLECTION ↗
+    </a>
+
+  </div>
+
+</section>
+
+<!-- STATEMENT SECTION -->
+<section class="border-t-2 border-black">
+
+  <!-- ROW 1 -->
+  <div class="grid grid-cols-[30%_70%] bg-[#C83216]
+              border-b-2 border-black">
+
+    <div class="border-r-2 border-black p-5
+                flex items-center">
+      <p class="font-cherry text-xl text-[#FFF1D0]">
+        Looking for...
+      </p>
+    </div>
+
+    <div class="p-5 flex items-center">
+      <h2 class="font-lilita text-3xl md:text-4xl
+                 text-[#FFE34D]">
+        SOMETHING UNIQUE?
+      </h2>
+    </div>
+
+  </div>
+
+  <!-- ROW 2 -->
+  <div class="grid grid-cols-[30%_70%] bg-[#FFE34D]
+              border-b-2 border-black">
+
+    <div class="border-r-2 border-black p-5
+                flex items-center">
+      <p class="font-cherry text-xl">
+        Want to wear...
+      </p>
+    </div>
+
+    <div class="p-5 flex items-center">
+      <h2 class="font-lilita text-3xl md:text-4xl">
+        A LITTLE BIT OF THE PAST?
+      </h2>
+    </div>
+
+  </div>
+
+  <!-- ROW 3 -->
+  <div class="grid grid-cols-[30%_70%] bg-[#57951B]
+              border-b-2 border-black">
+
+    <div class="border-r-2 border-black p-5
+                flex items-center">
+      <p class="font-cherry text-xl text-white">
+        Love the vibe of...
+      </p>
+    </div>
+
+    <div class="p-5 flex items-center">
+      <h2 class="font-lilita text-3xl md:text-4xl
+                 text-[#FFF1D0]">
+        VINTAGE & TIMELESS STYLE?
+      </h2>
+    </div>
+
+  </div>
+
+</section>
+<!-- INTRO COLLECTION -->
+<section class="bg-[#C83216] px-8 py-16
+                flex flex-col md:flex-row
+                items-center justify-between gap-8">
+
+  <div class="md:w-1/2">
+    <p class="font-cherry text-xl text-[#FFE34D]">
+      WELL... LOOK NO FURTHER!
+    </p>
+
+    <h2 class="font-lilita text-5xl md:text-6xl
+               text-[#FFF1D0] mt-4 leading-tight">
+      YOU'RE IN<br>
+      THE RIGHT<br>
+      PLACE!
+    </h2>
+
+    <a href="shop.html"
+       class="inline-block mt-7 bg-[#FFE34D]
+              border-2 border-black rounded-full
+              px-8 py-3 font-dm font-bold
+              hover:bg-white">
+      EXPLORE OUR SHOP →
+    </a>
+  </div>
+
+  <div class="md:w-1/2">
+  <img
+    src="assets\loveu.jpg"
+    alt="1960s vintage fashion collection"
+    class="w-full aspect-square object-cover
+           border-2 border-black"
+  >
+</div>
+
+</section>
+<!-- NEW ARRIVALS -->
+<section class="bg-[#FFE34D] px-8 py-16">
+
+  <!-- SECTION TITLE -->
+  <div class="text-center mb-10">
+    <p class="font-cherry text-lg">FRESH FROM THE CLOSET</p>
+
+    <h2 class="font-lilita text-6xl mt-2">
+      NEW ARRIVALS!
+    </h2>
+
+    <p class="font-dm text-sm mt-3">
+      New pieces, same timeless feeling.
+    </p>
+  </div>
+
+  <!-- PRODUCT LIST -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+    
+<!-- PRODUCT 1 -->
+<div class="bg-[#FFF1D0] border-2 border-black p-3">
+
+  <div class="relative">
+    <img
+      src="assets\download (11).jpg"
+      alt="Horse Club Knit Top"
+      class="w-full h-[350px] object-contain bg-[#F7F4EC]"
+    >
+
+    <span class="absolute top-3 left-3
+                 bg-[#C83216] text-white
+                 px-3 py-1 font-dm text-xs font-bold">
+      NEW!
+    </span>
+  </div>
+
+  <div class="flex justify-between items-center mt-4">
+    <div>
+      <h3 class="font-lilita text-xl">HORSE CLUB KNIT TOP</h3>
+      <p class="font-dm text-sm mt-1">Rp89.000</p>
+    </div>
+
+    <a href="detail.html"
+       class="bg-[#57951B] text-white
+              border-2 border-black
+              px-4 py-2 font-dm text-sm font-bold">
+      VIEW →
+    </a>
+  </div>
+
+</div>
+
+
+<!-- PRODUCT 2 -->
+<div class="bg-[#FFF1D0] border-2 border-black p-3">
+
+  <div class="relative">
+    <img
+      src="assets\download (12).jpg"
+      alt="Mocha Fur Jacket"
+      class="w-full h-[350px] object-contain bg-[#F7F4EC]"
+    >
+
+    <span class="absolute top-3 left-3
+                 bg-[#57951B] text-white
+                 px-3 py-1 font-dm text-xs font-bold">
+      POPULAR
+    </span>
+  </div>
+
+  <div class="flex justify-between items-center mt-4">
+    <div>
+      <h3 class="font-lilita text-xl">MOCHA FUR JACKET</h3>
+      <p class="font-dm text-sm mt-1">Rp150.000</p>
+    </div>
+
+    <a href="detail.html"
+       class="bg-[#57951B] text-white
+              border-2 border-black
+              px-4 py-2 font-dm text-sm font-bold">
+      VIEW →
+    </a>
+  </div>
+
+</div>
+
+
+<!-- PRODUCT 3 -->
+<div class="bg-[#FFF1D0] border-2 border-black p-3">
+
+  <div class="relative">
+    <img
+      src="assets\download (14).jpg"
+      alt="Grumpy Cat Bag"
+      class="w-full h-[350px] object-contain bg-[#F7F4EC]"
+    >
+
+    <span class="absolute top-3 left-3
+                 bg-[#C83216] text-white
+                 px-3 py-1 font-dm text-xs font-bold">
+      LIMITED
+    </span>
+  </div>
+
+  <div class="flex justify-between items-center mt-4">
+    <div>
+      <h3 class="font-lilita text-xl">GRUMPY CAT BAG</h3>
+      <p class="font-dm text-sm mt-1">Rp75.000</p>
+    </div>
+
+    <a href="detail.html"
+       class="bg-[#57951B] text-white
+              border-2 border-black
+              px-4 py-2 font-dm text-sm font-bold">
+      VIEW →
+    </a>
+  </div>
+
+</div>
+</div>
+
+
+  <!-- VIEW ALL -->
+  <div class="text-center mt-10">
+    <a href="shop.html"
+       class="inline-block bg-[#C83216]
+              text-[#FFF1D0] border-2 border-black
+              px-10 py-3 font-dm font-bold
+              hover:bg-black">
+      VIEW ALL PRODUCTS →
+    </a>
+  </div>
+
+</section>
+<!-- ABOUT YESTERDAY CLUB -->
+<section class="bg-[#57951B] border-t-2 border-black
+               px-8 py-16">
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-10
+              items-center">
+
+    <!-- BAGIAN FOTO -->
+    <div class="relative">
+
+      
+<img
+  src="assets/60's.jpg"
+  alt="Yesterday Club 1960s vintage fashion campaign"
+  class="w-full h-[400px] object-contain bg-[#F7F4EC] border-2 border-black"
+>
+
+
+      <div class="absolute -bottom-5 -right-3
+                  bg-[#FFE34D] border-2 border-black
+                  px-5 py-3 rotate-3">
+        <p class="font-cherry text-lg">
+          EST. WITH LOVE ★
+        </p>
+      </div>
+
+    </div>
+
+    <!-- BAGIAN TEKS -->
+    <div class="text-[#FFF1D0]">
+
+      <p class="font-cherry text-xl text-[#FFE34D]">
+        A LITTLE STORY ABOUT US
+      </p>
+
+      <h2 class="font-lilita text-5xl md:text-6xl
+                 leading-tight mt-4">
+        NOT JUST<br>
+        OLD CLOTHES.
+      </h2>
+
+      <p class="font-dm text-base leading-relaxed
+                mt-6 max-w-lg">
+        Yesterday Club is a vintage-inspired fashion store
+        that brings timeless pieces back to life.
+        We believe every piece has its own story,
+        and every outfit deserves to be remembered.
+      </p>
+
+      <a href="shop.html"
+         class="inline-block mt-8
+                bg-[#FFE34D] text-black
+                border-2 border-black
+                px-8 py-3 font-dm font-bold
+                hover:bg-white">
+        FIND YOUR STYLE →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#17130F] text-[#FFF1D0] px-8 py-12">
+
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+    <!-- STORE INFO -->
+    <div>
+      <h2 class="font-lilita text-3xl">
+        YESTERDAY CLUB
+      </h2>
+
+      <p class="font-cherry text-sm mt-3">
+        OLD PIECES, NEW STORIES.
+      </p>
+    </div>
+
+    <!-- EXPLORE -->
+    <div>
+      <h3 class="font-lilita text-xl mb-4">
+        EXPLORE
+      </h3>
+
+      <div class="flex flex-col gap-2 font-dm text-sm">
+        <a href="index.html" class="hover:text-[#FFE34D]">HOME</a>
+        <a href="shop.html" class="hover:text-[#FFE34D]">SHOP</a>
+        <a href="detail.html" class="hover:text-[#FFE34D]">DETAIL</a>
+        <a href="cart.html" class="hover:text-[#FFE34D]">SHOPPING BAG</a>
+      </div>
+    </div>
+
+    <!-- LOCATION -->
+    <div>
+      <h3 class="font-lilita text-xl mb-4">
+        FIND US
+      </h3>
+
+      <p class="font-dm text-sm leading-relaxed">
+        New York, NY<br>
+        United States
+      </p>
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+    <div>
+  <h3 class="font-lilita text-xl mb-4">
+    FOLLOW US
+  </h3>
+
+  <a href="https://instagram.com/yesterdayclub"
+     class="font-dm text-sm hover:text-[#FFE34D]">
+    @yesterdayclub ↗
+  </a>
+</div>
+  </div>
+
+  <!-- OUR TEAM -->
+  <div class="border-t border-[#FFF1D0]/40 mt-10 pt-8">
+
+    <h3 class="font-lilita text-xl mb-4">
+      MADE BY OUR TEAM
+    </h3>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 font-dm text-sm">
+      <p>01. Ayu</p>
+      <p>02. Zalfa</p>
+      <p>03. Elpa</p>
+      <p>04. Dinda</p>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="border-t border-[#FFF1D0]/40 mt-8 pt-5 text-center">
+
+    <p class="font-dm text-xs">
+      © 2026 YESTERDAY CLUB. ALL RIGHTS RESERVED.
+    </p>
+
+  </div>
+
+</footer>
+</body>
+</html>
